@@ -38,6 +38,10 @@ Shadowrocket 黑名单模式路由规则（广告拦截 + 境外代理分流）�
 - 仓库更新：规则不定期维护，Push 到 `main` 分支后订阅链接即为最新
 - 用户更新：直接在 Shadowrocket 中更新配置即可获取最新版本
 
+## 致谢
+
+本仓库规则基于 [@h2y](https://github.com/h2y) 的开源项目 [Shadowrocket-ADBlock-Rules](https://github.com/h2y/Shadowrocket-ADBlock-Rules)（[sr_top500_banlist_ad.conf](https://h2y.github.io/Shadowrocket-ADBlock-Rules/sr_top500_banlist_ad.conf)）衍生，并在此基础上增补维护。感谢原作者的开源分享！
+
 ## 声明
 
 - 规则文件本身不包含任何代理服务器信息（节点、密码等），安全性可自行审查
