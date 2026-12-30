@@ -12,6 +12,8 @@ Shadowrocket 黑名单模式路由规则（广告拦截 + 境外代理分流）�
 
 黑名单模式：**只对规则命中的域名生效**，其余流量不经代理，国内网络体验不受影响。
 
+名单由 [gfwlist](https://github.com/gfwlist/gfwlist)（被禁网站清单）反向翻译而来：被禁网站收录进代理名单，仅命中才走代理，其余站点全部直连。不定期更新。
+
 规则包含但不限于：
 
 - Google / YouTube / Telegram / Twitter(X) / Instagram / TikTok / Reddit / Wikipedia 等境外服务
